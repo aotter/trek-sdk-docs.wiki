@@ -1,0 +1,1 @@
+Google Admob Mediation SuprAd png file
