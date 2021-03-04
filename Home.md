@@ -2,7 +2,7 @@ Welcome to the trek-sdk-docs wiki!
 
 File: UnifiedNativeAdView.xib
 
-![UnifiedNativeAdView](./GoogleAdMobMediationSuprAD/UnifiedNativeAdView.png)
+![UnifiedNativeAdView](/Users/justintsou/Desktop/UnifiedNativeAdView.png)
 
 
 File: TrekNativeAdTableViewCell.xib
