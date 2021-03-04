@@ -6,7 +6,7 @@ File: UnifiedNativeAdView.xib
 
 File: TrekNativeAdTableViewCell.xib
 
-![TrekNativeAdTableViewCell](./GoogleAdMobMediationSuprAD/TrekNativeAdTableViewCell.png)
+![TrekNativeAdTableViewCell](https://user-images.githubusercontent.com/46350143/109943071-c2233200-7d0f-11eb-894f-2ccd4ff701ee.png)
 
 
 File:TrekSuprAdTableViewCell.xib
