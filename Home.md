@@ -1,5 +1,8 @@
 Welcome to the trek-sdk-docs wiki!
 
+File: UnifiedNativeAdView.xib
+![TrekNativeAdTableViewCell](./GoogleAdMobMediationSuprAD/TrekNativeAdTableViewCell.png)
+
 File: TrekNativeAdTableViewCell.xib
 
 ![TrekNativeAdTableViewCell](./GoogleAdMobMediationSuprAD/TrekNativeAdTableViewCell.png)
